@@ -1,0 +1,12 @@
+{
+  "name": "tenpinhub",
+  "displayName": "TenPinHub",
+  "version": "1.0.0",
+  "description": "League night, brackets, scores, standings, tournaments and the secretary's weekly check, through your own TenPinHub account. Its tools can sign you up for brackets and side bets and tell the other bowler, send your scores to the board, note league dues paid, send TenPinHub a report when you ask, and let organizers and managers place bowlers in the finals or a bracket by hand. They never pay or move money.",
+  "author": { "name": "TenPinHub", "url": "https://tenpinhub.ai" },
+  "license": "MIT",
+  "homepage": "https://tenpinhub.ai/ai",
+  "documentationUrl": "https://tenpinhub.ai/ai",
+  "privacyPolicyUrl": "https://tenpinhub.ai/privacy",
+  "keywords": ["bowling", "league", "brackets", "tournament"]
+}

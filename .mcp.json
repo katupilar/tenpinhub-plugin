@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "tenpinhub": { "type": "http", "url": "https://tenpinhub.ai/api/mcp" }
+  }
+}
