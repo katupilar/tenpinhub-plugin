@@ -29,7 +29,7 @@ Not entered: say so, and that they enter in the app.
 
 ## Around it
 
-* Bets on a finals match: `finals_bets`, `bet_on_finals`, `answer_finals_bet`. They come back as a preview; wait for a yes.
+* Bets on a finals match aren't in this connection. Say so plainly.
 * The wrong people in a finals match, and they run it: that's Take over by hand (the take-over-by-hand skill, `take_over_finals`).
 * Entering, withdrawing, approving scores and payouts happen in the app. Say so plainly.
 

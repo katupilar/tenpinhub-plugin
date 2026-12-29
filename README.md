@@ -23,7 +23,6 @@ The TenPinHub connection has tools that send, sign up, record and change things 
 **Send to other people**
 
 * A side bet challenge to another bowler on tonight's board, who gets a notice: `challenge`. `answer_challenge` accepts or passes on one sent to you, and `cancel_challenge` takes back one you sent.
-* A bet on a finals match at a tournament, to someone at the event or open to anyone there: `bet_on_finals`. `answer_finals_bet` accepts or passes on one.
 * Your score for a game, to tonight's board for the manager to approve: `record_score`.
 * Something the app couldn't do, to TenPinHub's fix list with your name on it, only when you ask for that: `submit_override_feedback`.
 
@@ -31,7 +30,7 @@ The TenPinHub connection has tools that send, sign up, record and change things 
 
 * `sign_up` signs you up for tonight's brackets and side pots, or changes your sign up. The entry fees go on what you owe the person collecting.
 * `withdraw` takes you off tonight's board before it's drawn.
-* Accepting a side bet or a finals bet puts it on what you owe if you lose.
+* Accepting a side bet puts it on what you owe if you lose.
 
 **Change who bowls whom**
 
